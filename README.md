@@ -39,7 +39,8 @@
 ![Capital Allocation](https://img.shields.io/badge/Discretionary_Capital-SAR_0-087F8C?style=flat-square&labelColor=102A43)
 ![Reassessment](https://img.shields.io/badge/Reassessment-90_Days-087F8C?style=flat-square&labelColor=102A43)
 ![Assessment](https://img.shields.io/badge/Assessment-Illustrative-64748B?style=flat-square&labelColor=102A43)
-![Publication](https://img.shields.io/badge/Publication-8%2F10_Artifacts-C5A059?style=flat-square&labelColor=102A43)
+![Publication](https://img.shields.io/badge/Publication-10%2F10_Artifacts-087F8C?style=flat-square&labelColor=102A43)
+
 
 <!-- DIRECT ACCESS TO EXECUTIVE DELIVERABLES -->
 
@@ -384,8 +385,8 @@ The project comprises ten substantive consulting deliverables across six executi
 | HC-04 | Investment Screening & BBPH Matrix | Excel | [V1.0](02_Investment_Opportunity_and_Sourcing/HC-04_Investment_Screening_V1.0.xlsx) |
 | HC-05 | Integrated Master Financial Model | Excel | [V1.2](03_Investment_Economics_and_Financial_Appraisal/HC-05_Integrated_Master_Financial_Model_V1.2.xlsx) |
 | HC-06 | Portfolio Prioritization & Capital Allocation Model | Excel | [V1.0](04_Portfolio_Strategy_and_Capital_Allocation/HC-06_Portfolio_Prioritization_Capital_Allocation_V1.0.xlsx) |
-| HC-07 | Enterprise Investment Strategy & Capital Allocation Report | Word | Publication recovery pending |
-| HC-08 | Investment Governance & Benefits Realization Framework | Word | Publication recovery pending |
+| HC-07 | Enterprise Investment Strategy & Capital Allocation Report | Word | [V1.2](04_Portfolio_Strategy_and_Capital_Allocation/HC-07_Enterprise_Investment_Strategy_and_Capital_Allocation_Report_V1.2.docx) |
+| HC-08 | Investment Governance & Benefits Realization Framework | Word | [V1.2](05_Investment_Governance_and_Value_Realization/HC-08_Investment_Governance_and_Benefits_Realization_Framework_V1.2.docx) |
 | HC-09 | Investment Risk & Benefits Realization Register | Excel | [V1.1](05_Investment_Governance_and_Value_Realization/HC-09_Investment_Risk_Benefits_Realization_Register_V1.1.xlsx) |
 | HC-10 | Executive Investment Committee Decision Pack | PowerPoint | [V1.2](06_Executive_Investment_Decision/HC-10_Executive_Investment_Committee_Decision_Pack_V1.2.pptx) |
 
@@ -393,7 +394,7 @@ The project comprises ten substantive consulting deliverables across six executi
 
 [**View the complete HealthCapital AI™ Executive Documentation**](HealthCapital_AI_Executive_Documentation.ipynb)
 
-The executive notebook consolidates the strategic context, investment opportunity assessment, financial appraisal, portfolio strategy, governance framework, benefits realization and Investment Committee recommendation.
+The executive notebook consolidates the strategic context, investment opportunity assessment, financial appraisal, portfolio strategy, governance framework, benefits realization, and Investment Committee recommendation.
 
 ---
 
@@ -489,12 +490,14 @@ HealthCapital AI™ forms part of an independent executive professional portfoli
 
 ## Project Status
 
-- Executive documentation: Completed.
-- Enterprise consulting deliverables: Ten defined artifacts.
-- Repository publication: In final reconciliation.
+- Executive documentation: Completed — 12 documentation cells.
+- Enterprise consulting deliverables: Completed — 10 of 10 artifacts.
+- Consulting execution phases: Completed — 6 of 6 phases.
+- Repository publication: Completed, subject to final link verification.
 - Investment recommendation: HOLD.
+- Recommended new discretionary capital: SAR 0.
 - Production deployment: Outside project scope.
-- Final repository release: Pending publication and quality assurance.
+- Final repository release: Pending final quality assurance.
 
 ---
 
